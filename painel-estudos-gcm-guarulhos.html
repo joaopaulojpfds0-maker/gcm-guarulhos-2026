@@ -3112,6 +3112,31 @@
 
     <!-- TAB 1: CHECKLIST DO EDITAL -->
     <section id="tab-checklist" class="tab-panel active">
+      <!-- PLAYER INTEGRADO DO PODCAST DE REVISÃO FINAL (OS 17 TÓPICOS EM 1 PLANTÃO) -->
+      <div style="background:linear-gradient(135deg,rgba(15,23,42,0.96) 0%,rgba(30,58,138,0.88) 100%);border:1.5px solid #38bdf8;border-left:5px solid #10b981;border-radius:12px;padding:12px 16px;margin-bottom:14px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;box-shadow:0 8px 25px rgba(0,0,0,0.35);">
+        <div style="flex:1;min-width:250px;">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:3px;">
+            <span style="background:#10b981;color:#022c22;font-size:10.5px;font-weight:900;padding:2px 8px;border-radius:99px;text-transform:uppercase;">🎧 Podcast Oficial de Véspera</span>
+            <strong style="color:#fff;font-size:14px;">O Plantão de 24h do GCM Lucas &amp; 1ª Inspetora Helena (17/17 Tópicos IBAM)</strong>
+          </div>
+          <p style="font-size:12px;color:#cbd5e1;line-height:1.35;">Revisão narrativa completa conectando os 17 PDFs decupados em ocorrências reais da GCM Guarulhos, com foco total nas pegadinhas, prazos e penas da banca IBAM.</p>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <audio id="podcast-master-audio" controls preload="metadata" style="height:36px;max-width:290px;border-radius:8px;">
+            <source src="./Podcast_Revisao_Completa_17_Topicos_GCM_Guarulhos_IBAM.mp3" type="audio/mpeg">
+          </audio>
+          <select onchange="const a=document.getElementById('podcast-master-audio');if(a)a.playbackRate=parseFloat(this.value);" title="Velocidade do Podcast" style="background:#0f172a;color:#38bdf8;border:1px solid #38bdf8;border-radius:7px;padding:6px 8px;font-size:11.5px;font-weight:800;cursor:pointer;">
+            <option value="1">1.0x</option>
+            <option value="1.25">1.25x</option>
+            <option value="1.5">1.5x</option>
+            <option value="1.75">1.75x</option>
+            <option value="2">2.0x</option>
+          </select>
+          <a href="./Podcast_Revisao_Completa_17_Topicos_GCM_Guarulhos_IBAM.mp3" target="_blank" class="btn-pdf">🎧 Abrir MP3</a>
+          <a href="./roteiro-podcast-revisao-17-topicos-gcm-guarulhos.pdf" target="_blank" class="btn-pdf">📜 Roteiro PDF</a>
+        </div>
+      </div>
+
       <div class="toolbar">
         <div class="filter-group">
           <button class="filter-pill active" onclick="filterChecklist('all', this)">Todos os Tópicos do Guia (17)</button>
