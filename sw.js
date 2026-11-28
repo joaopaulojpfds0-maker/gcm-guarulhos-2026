@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gcm-guarulhos-v17';
+const CACHE_NAME = 'gcm-guarulhos-v18';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
