@@ -3044,10 +3044,10 @@
           <div class="kpi-top">
             <span class="kpi-title desktop-only">Progresso do Guia de Legislação</span>
             <span class="kpi-title mobile-only-inline">Guia</span>
-            <span class="kpi-badge-right" style="color:#38bdf8;font-weight:800;" id="kpi-percent-txt">94%</span>
+            <span class="kpi-badge-right" style="color:#38bdf8;font-weight:800;" id="kpi-percent-txt">100%</span>
           </div>
-          <div class="kpi-value desktop-only" id="kpi-checks-count">16 / 17 arquivos (94%)</div>
-          <div class="kpi-value mobile-only" id="kpi-checks-count-mob">16/17</div>
+          <div class="kpi-value desktop-only" id="kpi-checks-count">17 / 17 arquivos (100%)</div>
+          <div class="kpi-value mobile-only" id="kpi-checks-count-mob">17/17</div>
           <div class="progress-bar-wrap">
             <div class="progress-bar-fill" id="kpi-progress-bar"></div>
           </div>
@@ -3062,9 +3062,9 @@
             <span class="kpi-title mobile-only-inline">PDFs</span>
             <span class="desktop-only" style="color:#10b981;font-weight:800;">Prontos p/ Leitura</span>
           </div>
-          <div class="kpi-value" id="kpi-pdfs-ready">16 Tópicos</div>
+          <div class="kpi-value" id="kpi-pdfs-ready">17 Tópicos</div>
         </div>
-        <div class="kpi-sub desktop-only">16 PDFs decupados com lei seca compilada e quadros sinópticos prontos (CF 5º, 6º, 144 + CP 121-129, 146-150, 155-159, 312-327 + CPP 301-310 + Leis 13.022/14, 13.060/14, ECA, Idoso, Desarmamento, Maria da Penha, Abuso de Autoridade e Lei Municipal 7.792/19).</div>
+        <div class="kpi-sub desktop-only">17 PDFs decupados (100% do Edital!) com lei seca compilada e quadros sinópticos prontos (CF 5º, 6º, 144 + CP 121-129, 146-150, 155-159, 312-327 + CPP 301-310 + Leis 13.022/14, 13.060/14, ECA, Idoso, Desarmamento, Maria da Penha, Abuso de Autoridade, Lei Mun. 7.792/19 e Lei Mun. 8.361/25 + Dec. 44.264/26).</div>
       </div>
 
       <div class="kpi-card">
@@ -3422,6 +3422,7 @@
                 <option value="14. Lei 11.340/06 — Lei Maria da Penha">14. Lei 11.340/06 — Lei Maria da Penha (Arts. 1º ao 7º)</option>
                 <option value="15. Lei 13.869/19 — Abuso de Autoridade">15. Lei 13.869/19 — Lei de Abuso de Autoridade</option>
                 <option value="16. Lei Mun. 7.792/19 — Estatuto e Carreira GCM">16. Lei Mun. 7.792/19 — Estatuto e Carreira GCM Guarulhos</option>
+                <option value="17. Lei Mun. 8.361/25 &amp; Dec. 44.264/26 (Segurança Urbana)">17. Lei Mun. 8.361/25 &amp; Dec. 44.264/26 (Segurança Urbana e GCM)</option>
                 <option value="Conteúdo ainda não estudado">⏳ Conteúdo ainda não estudado (Outros Temas do Guia)</option>
               </select>
               <input type="text" id="new-fc-q" placeholder="Pergunta da Frente (ex: Qual a pena da Violação de Domicílio qualificada no art. 150, § 1º?)">
@@ -3748,10 +3749,13 @@
         block: "4. Legislação Municipal de Guarulhos — Peso 3",
         title: "Lei Municipal nº 8.361/2025 (Arts. 166 a 170) & Decreto nº 44.264/2026",
         shortTitle: "Lei Mun. 8.361/25 & Dec. 44.264/26",
-        desc: "Estrutura organizacional da Secretaria para Assuntos de Segurança Pública (SASP) de Guarulhos e regulamentação específica da atuação da Guarda Civil.",
+        desc: "Estrutura básica e atribuições da Secretaria de Segurança Urbana (SSU), Comando Geral (4 Núcleos), Subcomando (Coordenadoria, Central e 10 Inspetorias), Corregedoria e Ouvidoria da GCM.",
         priority: "Altíssima Incidência (Foco Máximo IBAM)",
-        hasPdf: false,
-        pdfs: []
+        hasPdf: true,
+        pdfs: [
+          { label: "📄 PDF Decupado", url: "./lei-municipal-8361-2025-e-decreto-44264-2026-gcm-guarulhos-decupado.pdf" },
+          { label: "📝 Caderno de Questões", url: "./Questões/questoes-17-lei-municipal-8361-2025-e-decreto-44264-2026.pdf" }
+        ]
       }
     ];
 
@@ -5598,6 +5602,111 @@
     "level": "Anexo II (Item C): Porte de Arma e Instância Recursal Máxima Disciplinar",
     "q": "Lei Municipal nº 7.792/2019, Anexo II, Item C, inciso I, alíneas 'i' e 't': A quem compete autorizar, suspender e cancelar o porte de arma funcional e particular na GCM Guarulhos? E quem é a instância recursal máxima nos processos disciplinares?",
     "a": "• <strong>Porte de Arma Funcional e Particular (Item C, I, 'i'):</strong> Compete ao <strong>Comandante Geral da Guarda Civil Municipal</strong> autorizar, suspender e cancelar o porte de arma de fogo funcional e particular dos integrantes da carreira da GCM, durante o serviço e fora dele, obedecidos os preceitos legais.<br>• <strong>Recursos Disciplinares e Instância Máxima (Item C, I, 't'):</strong> Compete ao <strong>Comandante Geral</strong> decidir sobre os recursos nos processos disciplinares, sendo a <strong>instância recursal máxima no âmbito administrativo o SECRETÁRIO PARA ASSUNTOS DE SEGURANÇA PÚBLICA (SASP)</strong>!"
+  },
+  {
+    "id": "fc-m8361-01",
+    "deck": "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)",
+    "level": "Estrutura Básica da Secretaria de Segurança Urbana (Art. 24 da Lei 8.361/25 e Art. 1º do Dec. 44.264/26)",
+    "q": "Lei Municipal nº 8.361/2025, Art. 24 (NR Lei nº 8.500/2026) e Art. 1º do Decreto nº 44.264/2026: Quais são os 7 órgãos que compõem a estrutura básica da Secretaria de Segurança Urbana (SSU) de Guarulhos?",
+    "a": "A <strong>Secretaria de Segurança Urbana (SSU)</strong> é composta pela seguinte estrutura básica (7 órgãos):<br>I - <strong>Gabinete do Secretário</strong> (abriga 3 Divisões: Assistência ao Gabinete, Inteligência e Academia de Formação de Guardas);<br>II - <strong>Gabinete do Secretário Adjunto</strong>;<br>III - <strong>Departamento de Gestão Administrativa, Orçamentária e Financeira de Segurança Urbana</strong> (abriga 4 Divisões);<br>IV - <strong>Comando Geral da Guarda Civil Municipal</strong> (abriga 4 Núcleos);<br>V - <strong>Subcomando da Guarda Civil Municipal</strong> (incluído pela Lei 8.500/26 — abriga 12 Unidades);<br>VI - <strong>Corregedoria da Guarda Civil Municipal</strong> (abriga 2 Seções);<br>VII - <strong>Ouvidoria da Guarda Civil Municipal</strong> (abriga 1 Seção)."
+  },
+  {
+    "id": "fc-m8361-02",
+    "deck": "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)",
+    "level": "Competências da Secretaria de Segurança Urbana: 8 Princípios, Trânsito e Fundo (Art. 166 da Lei 8.361/25)",
+    "q": "Lei Municipal nº 8.361/2025, Art. 166 (e Art. 2º do Dec. 44.264/2026): Quais são os 8 princípios expressos no inciso III? Como a SSU atua na segurança viária (inciso V)? E a quem compete gerir o Fundo Municipal de Segurança Pública (inciso XX)?",
+    "a": "• <strong>8 Princípios Expressos (Art. 166, III):</strong> <strong>Legalidade, moralidade, impessoalidade, imparcialidade, publicidade, razoabilidade, finalidade e eficiência</strong> (LIMPE + Imparcialidade, Razoabilidade e Finalidade).<br>• <strong>Segurança Viária (Art. 166, V):</strong> Compete à SSU zelar pela segurança viária, conforme o CTB e normas vigentes, <strong>mediante convênio com a Autoridade de Trânsito</strong>.<br>• <strong>Policiamento e Fundo (Art. 166, XV e XX):</strong> Compete à SSU promover o <strong>policiamento preventivo e ostensivo comunitário</strong> (XV) e <strong>gerir os recursos públicos constantes do Fundo Municipal de Segurança Pública</strong> (XX)."
+  },
+  {
+    "id": "fc-m8361-03",
+    "deck": "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)",
+    "level": "Departamento de Gestão Administrativa, Orçamentária e Financeira (Art. 167 da Lei 8.361/25)",
+    "q": "Lei Municipal nº 8.361/2025, Art. 167, incisos I a IV (e Art. 17 do Dec. 44.264/2026): Quais são as 4 competências do Departamento de Gestão Administrativa, Orçamentária e Financeira de Segurança Urbana?",
+    "a": "• <strong>I -</strong> exercer a missão de <strong>expandir a capacidade de gestão administrativa, orçamentária e patrimonial</strong> da Secretaria de Segurança Urbana;<br>• <strong>II -</strong> efetuar o <strong>controle orçamentário, financeiro e patrimonial</strong> da Secretaria de Segurança Urbana;<br>• <strong>III -</strong> executar a <strong>gestão e a aplicação dos recursos financeiros próprios ou advindos de convênios, emendas parlamentares e outros</strong>, de acordo com as diretrizes do Secretário e necessidades de cada unidade;<br>• <strong>IV -</strong> cuidar da <strong>conservação e da manutenção das instalações prediais</strong> afetas à Secretaria."
+  },
+  {
+    "id": "fc-m8361-04",
+    "deck": "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)",
+    "level": "Comando Geral da GCM: Porte de Arma, Relatório Anual e Recursos Disciplinares (Art. 168 da Lei 8.361/25)",
+    "q": "Lei Municipal nº 8.361/2025, Art. 168, incisos VIII, X, XI e XIII (e Art. 40 do Dec. 44.264/2026): Quais são as regras do Comando Geral da GCM sobre porte de arma, instauração de processo apuratório, relatório de atividades e recursos disciplinares?",
+    "a": "• <strong>Porte de Arma (VIII):</strong> Compete ao Comando Geral <strong>autorizar, suspender e cancelar o porte de arma de fogo funcional e particular</strong> dos integrantes da Corporação, <strong>durante o serviço e fora dele</strong>, obedecidos os preceitos legais.<br>• <strong>Processo Apuratório (X):</strong> <strong>Propor ao Corregedor da GCM</strong> a instauração de processo apuratório nas esferas administrativa, civil e criminal.<br>• <strong>Relatório Anual (XI):</strong> Apresentar <strong>relatório ANUAL</strong> de atividades e serviços realizados ao <strong>Secretário de Segurança Urbana</strong>.<br>• <strong>Recursos Disciplinares (XIII):</strong> Decidir sobre os recursos nos processos disciplinares, <strong>sendo a instância recursal máxima no âmbito administrativo, que passará à competência do Secretário de Segurança Urbana, nos casos de suspeição e/ou impedimento</strong>!"
+  },
+  {
+    "id": "fc-m8361-05",
+    "deck": "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)",
+    "level": "Subcomando da GCM e Decisão sobre Transferências (Art. 168-A da Lei 8.361/25 — Lei 8.500/2026)",
+    "q": "Lei Municipal nº 8.361/2025, Art. 168-A (incluído pela Lei nº 8.500/2026) e Art. 45 do Dec. 44.264/2026: Quais são as 6 competências do Subcomando da GCM e quem decide sobre as transferências de servidores da Corporação?",
+    "a": "Compete ao <strong>Subcomando da Guarda Civil Municipal</strong>:<br>• <strong>I -</strong> assessorar o Comandante Geral no planejamento das atividades da GCM;<br>• <strong>II -</strong> <strong>coordenar:</strong> a) as operações e atividades da GCM; b) a integração dos serviços entre suas unidades, demais órgãos e outras forças; c) o atendimento da GCM ao munícipe; e d) <strong>as ações das Inspetorias da GCM</strong>;<br>• <strong>III -</strong> elaborar estudos e relatórios gerenciais dos programas, projetos e atividades;<br>• <strong>IV -</strong> acompanhar pedidos de órgãos, sociedade civil, conselhos e Poderes, e publicações atinentes ao Comando Geral;<br>• <strong>V -</strong> emitir parecer em procedimentos administrativos assessorando o Comandante Geral;<br>• <strong>VI - DECIDIR sobre as transferências de servidores da Corporação, observando diretrizes do Comando Geral e do Secretário da Pasta!</strong>"
+  },
+  {
+    "id": "fc-m8361-06",
+    "deck": "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)",
+    "level": "Corregedoria da GCM: Correições, Evolução Patrimonial e Perícias (Art. 169 da Lei 8.361/25)",
+    "q": "Lei Municipal nº 8.361/2025, Art. 169 (NR Lei nº 8.429/2025) e Art. 54 do Dec. 44.264/2026: Quais são as atribuições da Corregedoria da GCM quanto a correições, estágio probatório/chefias, evolução patrimonial (sinais exteriores de riqueza) e requisição de perícias?",
+    "a": "• <strong>Autonomia e Correições (I, III e IV):</strong> Órgão autônomo, permanente, independente e eficaz; apura denúncias e realiza <strong>visitas de inspeção e correições ordinárias e extraordinárias</strong> em quaisquer unidades da GCM.<br>• <strong>Investigação Ética, Social e Funcional (V e VI):</strong> Promove, a qualquer tempo, investigação sobre membros da corporação (em especial no <strong>estágio probatório</strong>, e de <strong>indicados para chefia/funções de confiança quando solicitado pelo Secretário</strong>), emitindo <strong>parecer conclusivo</strong> quanto a penalidades, permanência ou desligamento.<br>• <strong>Evolução Patrimonial e Enriquecimento Ilícito (IX):</strong> Acompanha a <strong>evolução patrimonial</strong> com exame sistemático das declarações de bens e renda e observa a existência de <strong>sinais exteriores de riqueza</strong>.<br>• <strong>Requisições e Perícias (XII e XIII):</strong> Solicita documentos a entes públicos e pessoas físicas/jurídicas de direito privado (XII) e <strong>requisita a realização de perícias a órgãos e entidades da Administração Pública Municipal</strong> (XIII)."
+  },
+  {
+    "id": "fc-m8361-07",
+    "deck": "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)",
+    "level": "Ouvidoria da GCM e Encaminhamento à Corregedoria (Art. 170 da Lei 8.361/25)",
+    "q": "Lei Municipal nº 8.361/2025, Art. 170 (e Art. 57 do Dec. 44.264/2026): A Ouvidoria da GCM instaura diretamente inspeções e correições? Quais são suas atribuições nos incisos III a VIII?",
+    "a": "• <strong>NÃO instaura diretamente inspeções e correições (Art. 170, VI):</strong> A Ouvidoria da GCM requisita informações e realiza diligências visando à obtenção de esclarecimentos junto aos setores administrativos e órgãos auxiliares da Corporação, <strong>encaminhando-as à Corregedoria da GCM para a instauração de inspeções e correições, caso necessário e justificável</strong>!<br>• <strong>Outras atribuições (Art. 170):</strong> Age de forma autônoma, permanente, independente e eficaz (I); fiscaliza, investiga, audita e propõe políticas de qualificação e capacitação (III); recebe reclamações, denúncias, sugestões e elogios (IV e V); propõe soluções e recomendações ao Comando Geral e à Corregedoria (VII); e informa ao interessado as providências adotadas, <strong>excepcionados os casos em que a lei assegurar o dever de sigilo</strong> (VIII)."
+  },
+  {
+    "id": "fc-m8361-08",
+    "deck": "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)",
+    "level": "Pegadinha Campeã IBAM: Tríade de Relatórios Periódicos (Comando vs. Corregedoria vs. Ouvidoria)",
+    "q": "Comparativo Cirúrgico IBAM (Arts. 168, XI, 169, VIII e 170, X da Lei nº 8.361/2025): Qual é a periodicidade e quem são os destinatários dos relatórios obrigatórios do Comando Geral da GCM, da Corregedoria da GCM e da Ouvidoria da GCM?",
+    "a": "1) <strong>Comando Geral da GCM (Art. 168, XI):</strong> Apresenta relatório <strong>ANUAL</strong> de atividades e serviços realizados ao <strong>Secretário de Segurança Urbana</strong>.<br>2) <strong>Corregedoria da GCM (Art. 169, VIII):</strong> Apresenta relatório <strong>TRIMESTRAL</strong> das atividades e serviços realizados ao <strong>Comando Geral da GCM e ao Secretário de Segurança Urbana</strong>.<br>3) <strong>Ouvidoria da GCM (Art. 170, X):</strong> Elabora e encaminha relatório <strong>TRIMESTRAL</strong> (referente a reclamações, denúncias, críticas, elogios, sugestões e resultados) ao <strong>Secretário de Segurança Urbana e ao Prefeito</strong>!"
+  },
+  {
+    "id": "fc-m8361-09",
+    "deck": "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)",
+    "level": "Requisitos e Vedação Mortal: Corregedor vs. Ouvidor da GCM (Arts. 227, 228, 231 e 232 da Lei 8.361/25)",
+    "q": "Lei Municipal nº 8.361/2025, Arts. 227, 228, 231 e 232: Quais são os requisitos para ser nomeado Corregedor e Corregedor Adjunto da GCM? E qual é a vedação expressa para os cargos de Ouvidor e Ouvidor Adjunto da GCM?",
+    "a": "• <strong>Corregedor e Corregedor Adjunto da GCM (Arts. 227, p.ú. e 228, p.ú.):</strong><br>I - ser servidor ocupante de cargo ou titular de emprego público da <strong>carreira de Guarda Civil Municipal, a partir da Categoria 7, do Nível III</strong> (1º Inspetor ou Inspetor Chefe);<br>II - formação em <strong>nível superior</strong>;<br>III - <strong>não possuir sanções administrativas e disciplinares nos últimos 2 (dois) anos</strong>, a contar da nomeação.<br>• <strong>Ouvidor e Ouvidor Adjunto da GCM (Arts. 231, §§ 1º e 2º e 232, §§ 1º e 2º):</strong> Exigem formação em <strong>nível superior</strong> e devem ser ocupados por servidor do <strong>quadro permanente do Município de Guarulhos</strong> (§ 1º), mas <strong>NÃO PODERÃO SER OCUPADOS por servidor municipal pertencente ao quadro funcional da Guarda Civil Municipal (§ 2º)</strong>!"
+  },
+  {
+    "id": "fc-m8361-10",
+    "deck": "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)",
+    "level": "Os 4 Núcleos Subordinados ao Comando Geral da GCM (Arts. 41 a 44 do Decreto 44.264/2026)",
+    "q": "Decreto Municipal nº 44.264/2026, Art. 1º, C e Arts. 41 a 44: Quais são os 4 Núcleos subordinados diretamente ao Comando Geral da GCM e qual deles expede a identidade funcional da Corporação?",
+    "a": "Os <strong>4 Núcleos do Comando Geral da GCM</strong> são:<br>1) <strong>Núcleo de Controle e Emissão de Porte de Armas (Art. 41):</strong> mantém arquivos e controla validade dos documentos de porte funcional/particular e <strong>expede o documento de identidade funcional dos integrantes da Corporação (inc. V)</strong>;<br>2) <strong>Núcleo de Assessoramento Jurídico (Art. 42):</strong> assessora o Comandante Geral em demandas jurídicas e pareceres;<br>3) <strong>Núcleo de Processamento, Controle e de Recursos de Autuações (Art. 43):</strong> gerencia e processa os <strong>autos de infração, incluindo a lavratura de multas (inc. III)</strong>;<br>4) <strong>Núcleo de Processamento e Gestão de Ordens de Serviço (Art. 44):</strong> responde pela confecção, cancelamento, controle e gestão das <strong>ordens de serviço</strong> destinadas às Inspetorias."
+  },
+  {
+    "id": "fc-m8361-11",
+    "deck": "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)",
+    "level": "As 12 Unidades Subordinadas ao Subcomando da GCM (Art. 1º, D e Arts. 46 a 53 do Decreto 44.264/2026)",
+    "q": "Decreto Municipal nº 44.264/2026, Art. 1º, D e Arts. 46 a 53: Quais são as 12 unidades subordinadas diretamente ao Subcomando da GCM?",
+    "a": "O <strong>Subcomando da GCM</strong> abriga <strong>12 Unidades</strong>:<br>• <strong>I - Coordenadoria Operacional da GCM (Art. 46):</strong> responde pela administração e pelo emprego da GCM e realiza o planejamento operacional;<br>• <strong>II - Central de Atendimento, Despacho e Monitoramento da GCM (Art. 47):</strong> atendimento telefônico e via rádio, monitoramento de câmeras e despacho de ocorrências;<br>• <strong>III a VII - 5 Inspetorias Regionais (Art. 48):</strong> Inspetorias <strong>Centro, Norte, Sul, Leste e Oeste</strong> da GCM;<br>• <strong>VIII a XII - 5 Inspetorias Especializadas (Arts. 49 a 53):</strong><br>&nbsp;&nbsp;VIII - Inspetoria de <strong>Trânsito</strong>;<br>&nbsp;&nbsp;IX - Inspetoria de <strong>Rondas Ostensivas Municipais (ROMU)</strong>;<br>&nbsp;&nbsp;X - Inspetoria <strong>Ambiental</strong>;<br>&nbsp;&nbsp;XI - Inspetoria <strong>Canil</strong>;<br>&nbsp;&nbsp;XII - Inspetoria de <strong>Proteção e Ações Sociais Preventivas</strong>."
+  },
+  {
+    "id": "fc-m8361-12",
+    "deck": "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)",
+    "level": "Atribuições Específicas: ROMU (Art. 50) vs. Inspetoria de Proteção e Ações Sociais Preventivas (Art. 53)",
+    "q": "Decreto Municipal nº 44.264/2026, Arts. 50 e 53: Diferencie cirurgicamente o foco de atuação da Inspetoria de Rondas Ostensivas Municipais (ROMU) e da Inspetoria de Proteção e Ações Sociais Preventivas.",
+    "a": "• <strong>Inspetoria de Rondas Ostensivas Municipais — ROMU (Art. 50, II):</strong> Gere a GCM observando as determinações atinentes ao <strong>Patrulhamento Tático, Controle de Distúrbios Civis (CDC), Segurança em Eventos Poliesportivos, escoltas de Dignitários e demais Eventos Organizados ou não</strong>.<br>• <strong>Inspetoria de Proteção e Ações Sociais Preventivas (Art. 53, II):</strong> Gere a GCM observando as legislações e determinações atinentes a <strong>violência doméstica, medidas protetivas, violência sexual, grupos vulneráveis</strong>, e ações e programas educativos de <strong>prevenção ao uso indevido de drogas, educação ambiental e educação de trânsito</strong>."
+  },
+  {
+    "id": "fc-m8361-13",
+    "deck": "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)",
+    "level": "Gabinete do Secretário: Segurança Patrimonial, Tiro de Guerra, Inteligência e Academia (Arts. 9º a 16 do Dec. 44.264/26)",
+    "q": "Decreto Municipal nº 44.264/2026, Arts. 9º, 10, 12, 14, 15 e 16: A qual órgão subordinam-se a Inteligência e a Academia de Formação de Guardas? E o que compete à Segurança Patrimonial (Art. 9º), Tiro de Guerra (Art. 10) e às 2 Seções da Academia (Arts. 15 e 16)?",
+    "a": "Todas integram o <strong>Gabinete do Secretário de Segurança Urbana (Art. 1º, A)</strong>:<br>• <strong>Segurança Patrimonial (Art. 9º):</strong> Gere a vigilância nos próprios municipais via serviço de guarda patrimonial e estabelece <strong>plano trienal gradativo</strong>.<br>• <strong>Tiro de Guerra e Juntas Militares (Art. 10):</strong> Administra atividades correlatas e controla jornada/frequência dos servidores municipais cedidos.<br>• <strong>Divisão de Inteligência (Art. 12):</strong> Realiza vistorias e diligências em bens de uso especial, uso comum e espaços públicos/privados com aglomeração, <strong>deliberados pelo Secretário e Comando Geral da GCM</strong>.<br>• <strong>Divisão da Academia de Formação (Art. 14):</strong> Emite certificados do Centro de Formação; sua <strong>Seção de Armamento e Tiro (Art. 15)</strong> executa a <strong>gestão do estande de tiro</strong>; e sua <strong>Seção de Gestão da Academia (Art. 16)</strong> responde pela <strong>disciplina do corpo docente</strong> e custodia o arquivo de prontuários dos alunos."
+  },
+  {
+    "id": "fc-m8361-14",
+    "deck": "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)",
+    "level": "Departamento Administrativo: Psicologia, Seguro de Vida e as 4 Seções de Logística (Arts. 20 a 39 do Dec. 44.264/26)",
+    "q": "Decreto Municipal nº 44.264/2026, Arts. 21, 22 e 36 a 39: Qual seção gerencia o seguro de vida dos GCMs? E como se dividem as atribuições de armas, SFPC e CNHs nas 4 Seções da Divisão de Logística?",
+    "a": "• <strong>Seção Técnica de Psicologia (Art. 21):</strong> Apoia nos testes psicológicos para emissão de porte de arma/admissional e indica a capacidade laboral psicológica.<br>• <strong>Seção Técnica de Serviço Social (Art. 22, III):</strong> <strong>Viabiliza e gerencia o seguro de vida dos Guardas Civis Municipais!</strong><br>• <strong>As 4 Seções da Divisão de Logística (Arts. 36 a 39):</strong><br>&nbsp;&nbsp;1) <strong>Suprimentos e Apoio Logístico (Art. 36):</strong> emite cautelas de materiais bélicos e entrega ao efetivo de Unidade <strong>quando determinado pelo Comando Geral da GCM</strong>;<br>&nbsp;&nbsp;2) <strong>Gestão e Controle Documental (Art. 37):</strong> acompanha registros/portes, documentações junto ao <strong>SFPC</strong>, atestados para aquisição/renovação de <strong>arma particular</strong> e informações de transferência/lotação;<br>&nbsp;&nbsp;3) <strong>Gestão e Manutenção de Frota (Art. 38):</strong> controla frota, <strong>regularidade das CNHs dos GCMs</strong> e infrações de trânsito da frota;<br>&nbsp;&nbsp;4) <strong>Seção Técnica de Armaria (Art. 39):</strong> controla movimentação e livros de registro de armas/munições, pequenos reparos, equipamentos de contenção de distúrbios e cautelas das armas."
+  },
+  {
+    "id": "fc-m8361-15",
+    "deck": "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)",
+    "level": "Seções da Corregedoria e da Ouvidoria e Diligências Conjuntas (Arts. 55, 56 e 58 do Decreto 44.264/2026)",
+    "q": "Decreto Municipal nº 44.264/2026, Arts. 55, 56 e 58: Quais são as 2 Seções da Corregedoria da GCM e a única Seção da Ouvidoria da GCM, e como elas atuam em conjunto perante órgãos externos?",
+    "a": "• <strong>Corregedoria da GCM (2 Seções):</strong><br>&nbsp;&nbsp;1) <strong>Seção Técnica de Investigação e Apuração Disciplinar (Art. 55):</strong> analisa tecnicamente as denúncias de condutas irregulares e transgressivas e auxilia na construção das normativas internas da Corregedoria;<br>&nbsp;&nbsp;2) <strong>Seção Administrativa de Apoio e Gestão Documental (Art. 56):</strong> faz a gestão documental de PADs e sindicâncias, mantém banco de dados disciplinar, <strong>auxilia no acompanhamento da evolução patrimonial dos GCMs (inc. V)</strong> e oficia/diligencia nos órgãos da Justiça Criminal, Polícia Civil, Polícia Militar e outros, <strong>em conjunto, quando necessário, com a Seção Administrativa de Apoio à Ouvidoria da GCM (inc. III)</strong>.<br>• <strong>Ouvidoria da GCM (1 Seção — Art. 58):</strong> <strong>Seção Administrativa de Apoio à Ouvidoria da GCM</strong> (realiza atendimento telefônico e presencial, oficia/diligencia em órgãos federais, estaduais e municipais em conjunto com a Seção da Corregedoria e mantém arquivo dos atos publicados no Diário Oficial)."
   }
 ];
 
@@ -5625,6 +5734,7 @@
       { key: "14. Lei 11.340/06 — Lei Maria da Penha", short: "Lei 11.340/06 (Maria da Penha)" },
       { key: "15. Lei 13.869/19 — Abuso de Autoridade", short: "Lei 13.869/19 (Abuso)" },
       { key: "16. Lei Mun. 7.792/19 — Estatuto e Carreira GCM", short: "Lei Mun. 7.792/19 (GCM)" },
+      { key: "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)", short: "Lei 8.361/25 & Dec. 44.264/26" },
       { key: "Conteúdo ainda não estudado", short: "Ainda não estudado", conditionalHidden: true }
     ];
 
@@ -5646,6 +5756,7 @@
       if (rawDeck.includes("11.340") || rawDeck.includes("Maria da Penha")) return "14. Lei 11.340/06 — Lei Maria da Penha";
       if (rawDeck.includes("13.869") || rawDeck.includes("Abuso de Autoridade")) return "15. Lei 13.869/19 — Abuso de Autoridade";
       if (rawDeck.includes("7.792") || rawDeck.includes("Carreira GCM")) return "16. Lei Mun. 7.792/19 — Estatuto e Carreira GCM";
+      if (rawDeck.includes("8.361") || rawDeck.includes("44.264") || rawDeck.includes("Segurança Urbana")) return "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)";
       if (DECUPADO_TOPICS_ORDER.some(d => d.key === rawDeck)) return rawDeck;
       return "Conteúdo ainda não estudado";
     }
@@ -5667,7 +5778,8 @@
         "lei-desarmamento": { lei: true, pdf: true, questoes: false, revisado: false },
         "lei-maria-penha": { lei: true, pdf: true, questoes: false, revisado: false },
         "lei-abuso": { lei: true, pdf: true, questoes: false, revisado: false },
-        "mun-7792": { lei: true, pdf: true, questoes: false, revisado: false }
+        "mun-7792": { lei: true, pdf: true, questoes: false, revisado: false },
+        "mun-8361-dec44264": { lei: true, pdf: true, questoes: false, revisado: false }
       },
       // Registro diário com os 3 itens obrigatórios para ficar verde
       calDaysData: {
@@ -5693,6 +5805,7 @@
         "14. Lei 11.340/06 — Lei Maria da Penha",
         "15. Lei 13.869/19 — Abuso de Autoridade",
         "16. Lei Mun. 7.792/19 — Estatuto e Carreira GCM",
+        "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)",
         "Conteúdo ainda não estudado"
       ],
       fcRatings: {},      // id -> 'again' | 'hard' | 'mastered'
@@ -5936,15 +6049,15 @@
         });
       }
 
-      // Garante que novos tópicos decupados (07 a 16) fiquem marcados com PDF e no filtro
-      ["cp-312-327", "cpp-301-310", "lei-13022", "lei-uso-forca", "lei-eca", "lei-idoso", "lei-desarmamento", "lei-maria-penha", "lei-abuso", "mun-7792"].forEach(tid => {
+      // Garante que novos tópicos decupados (07 a 17) fiquem marcados com PDF e no filtro
+      ["cp-312-327", "cpp-301-310", "lei-13022", "lei-uso-forca", "lei-eca", "lei-idoso", "lei-desarmamento", "lei-maria-penha", "lei-abuso", "mun-7792", "mun-8361-dec44264"].forEach(tid => {
         if (!appState.checks[tid]) {
           appState.checks[tid] = { lei: true, pdf: true, questoes: false, revisado: false };
         } else {
           appState.checks[tid].pdf = true;
         }
       });
-      ["07. CP — Arts. 312 a 327", "08. CPP — Arts. 301 a 310", "09. Lei 13.022/14 — Estatuto Geral GCM", "10. Lei 13.060/14 & Dec. 12.341/24 (Uso da Força)", "11. Lei 8.069/90 — ECA", "12. Lei 10.741/03 — Estatuto da Pessoa Idosa", "13. Lei 10.826/03 — Estatuto do Desarmamento", "14. Lei 11.340/06 — Lei Maria da Penha", "15. Lei 13.869/19 — Abuso de Autoridade", "16. Lei Mun. 7.792/19 — Estatuto e Carreira GCM"].forEach(dkey => {
+      ["07. CP — Arts. 312 a 327", "08. CPP — Arts. 301 a 310", "09. Lei 13.022/14 — Estatuto Geral GCM", "10. Lei 13.060/14 & Dec. 12.341/24 (Uso da Força)", "11. Lei 8.069/90 — ECA", "12. Lei 10.741/03 — Estatuto da Pessoa Idosa", "13. Lei 10.826/03 — Estatuto do Desarmamento", "14. Lei 11.340/06 — Lei Maria da Penha", "15. Lei 13.869/19 — Abuso de Autoridade", "16. Lei Mun. 7.792/19 — Estatuto e Carreira GCM", "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)"].forEach(dkey => {
         if (Array.isArray(appState.selectedDecks) && !appState.selectedDecks.includes(dkey)) {
           appState.selectedDecks.push(dkey);
         }
@@ -6180,11 +6293,11 @@
           if (!Array.isArray(parsed.selectedDecks) || parsed.selectedDecks.length === 0) {
             appState.selectedDecks = DECUPADO_TOPICS_ORDER.filter(t => !t.conditionalHidden).map(t => t.key);
           } else {
-            ["07. CP — Arts. 312 a 327", "08. CPP — Arts. 301 a 310", "09. Lei 13.022/14 — Estatuto Geral GCM", "10. Lei 13.060/14 & Dec. 12.341/24 (Uso da Força)", "11. Lei 8.069/90 — ECA", "12. Lei 10.741/03 — Estatuto da Pessoa Idosa", "13. Lei 10.826/03 — Estatuto do Desarmamento", "14. Lei 11.340/06 — Lei Maria da Penha", "15. Lei 13.869/19 — Abuso de Autoridade", "16. Lei Mun. 7.792/19 — Estatuto e Carreira GCM"].forEach(dkey => {
+            ["07. CP — Arts. 312 a 327", "08. CPP — Arts. 301 a 310", "09. Lei 13.022/14 — Estatuto Geral GCM", "10. Lei 13.060/14 & Dec. 12.341/24 (Uso da Força)", "11. Lei 8.069/90 — ECA", "12. Lei 10.741/03 — Estatuto da Pessoa Idosa", "13. Lei 10.826/03 — Estatuto do Desarmamento", "14. Lei 11.340/06 — Lei Maria da Penha", "15. Lei 13.869/19 — Abuso de Autoridade", "16. Lei Mun. 7.792/19 — Estatuto e Carreira GCM", "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)"].forEach(dkey => {
               if (!appState.selectedDecks.includes(dkey)) appState.selectedDecks.push(dkey);
             });
           }
-          ["cp-312-327", "cpp-301-310", "lei-13022", "lei-uso-forca", "lei-eca", "lei-idoso", "lei-desarmamento", "lei-maria-penha", "lei-abuso", "mun-7792"].forEach(tid => {
+          ["cp-312-327", "cpp-301-310", "lei-13022", "lei-uso-forca", "lei-eca", "lei-idoso", "lei-desarmamento", "lei-maria-penha", "lei-abuso", "mun-7792", "mun-8361-dec44264"].forEach(tid => {
             if (!appState.checks[tid]) {
               appState.checks[tid] = { lei: true, pdf: true, questoes: false, revisado: false };
             } else {
@@ -6304,7 +6417,8 @@
       "lei-desarmamento": "13. Lei 10.826/03 — Estatuto do Desarmamento",
       "lei-maria-penha": "14. Lei 11.340/06 — Lei Maria da Penha",
       "lei-abuso": "15. Lei 13.869/19 — Abuso de Autoridade",
-      "mun-7792": "16. Lei Mun. 7.792/19 — Estatuto e Carreira GCM"
+      "mun-7792": "16. Lei Mun. 7.792/19 — Estatuto e Carreira GCM",
+      "mun-8361-dec44264": "17. Lei Mun. 8.361/25 & Dec. 44.264/26 (Segurança Urbana)"
     };
 
     function getTopicFlashcardPerformance(topicId) {
