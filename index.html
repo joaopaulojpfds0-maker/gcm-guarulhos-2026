@@ -2971,6 +2971,61 @@
       box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
     }
 
+  
+    /* === BIBLIOTECA DE PLANOS & PDFs === */
+    .bib-layout { display: grid; grid-template-columns: 300px 1fr; gap: 16px; min-height: 75vh; }
+    .bib-sidebar { background: rgba(15, 23, 42, 0.92); border: 1px solid rgba(148,163,184,0.2); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 8px; max-height: 78vh; overflow-y: auto; }
+    .bib-group-title { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: #38bdf8; margin: 8px 0 4px; padding-left: 4px; }
+    .bib-item { text-align: left; background: rgba(30,41,59,0.65); border: 1px solid rgba(148,163,184,0.16); color: #e2e8f0; border-radius: 10px; padding: 10px 12px; cursor: pointer; font-size: 12.5px; font-weight: 600; transition: all .18s; display: flex; align-items: center; gap: 8px; }
+    .bib-item:hover { border-color: #38bdf8; background: rgba(56,189,248,0.12); }
+    .bib-item.active { border-color: #f59e0b; background: rgba(245,158,11,0.16); color: #fde68a; font-weight: 700; }
+    .bib-viewer { background: rgba(15, 23, 42, 0.95); border: 1px solid rgba(148,163,184,0.22); border-radius: 14px; display: flex; flex-direction: column; overflow: hidden; min-height: 78vh; }
+    .bib-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 16px; border-bottom: 1px solid rgba(148,163,184,0.18); background: rgba(11,18,32,0.9); }
+    .bib-doc-title { font-size: 14px; font-weight: 800; color: #f8fafc; }
+    .bib-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .bib-btn { padding: 6px 12px; border-radius: 8px; font-size: 12px; font-weight: 700; border: 1px solid rgba(56,189,248,0.4); background: rgba(56,189,248,0.15); color: #7dd3fc; cursor: pointer; text-decoration: none; }
+    .bib-btn:hover { background: rgba(56,189,248,0.28); }
+    .bib-frame { width: 100%; flex: 1; min-height: 70vh; border: none; background: #1e293b; }
+    .bib-plan-content { padding: 24px 28px; overflow-y: auto; max-height: 72vh; color: #e2e8f0; line-height: 1.65; font-size: 14.5px; }
+    .bib-plan-content h2 { color: #fbbf24; margin: 20px 0 10px; font-size: 18px; border-bottom: 1px solid rgba(251,191,36,0.25); padding-bottom: 6px; }
+    .bib-plan-content h3 { color: #38bdf8; margin: 14px 0 8px; font-size: 15.5px; }
+    .bib-plan-content table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13px; }
+    .bib-plan-content th, .bib-plan-content td { border: 1px solid rgba(148,163,184,0.25); padding: 8px 10px; text-align: left; }
+    .bib-plan-content th { background: rgba(30,58,138,0.5); color: #93c5fd; }
+    .bib-alert { background: rgba(239,68,68,0.14); border-left: 4px solid #ef4444; padding: 12px 16px; border-radius: 8px; margin: 12px 0; color: #fecaca; }
+
+    /* === LEITOR TIPO KINDLE (QUADRINHOS TAF) === */
+    .kindle-shell { border-radius: 16px; border: 1px solid rgba(148,163,184,0.25); overflow: hidden; display: flex; flex-direction: column; transition: background .25s, color .25s; }
+    .kindle-shell.theme-dark { background: #0b0f17; color: #e2e8f0; }
+    .kindle-shell.theme-sepia { background: #f4ecd8; color: #3b2f2f; border-color: #d6c7a9; }
+    .kindle-shell.theme-light { background: #f8fafc; color: #0f172a; border-color: #cbd5e1; }
+    .kindle-shell.is-fullscreen { position: fixed; inset: 0; z-index: 9999; border-radius: 0; border: none; height: 100vh; width: 100vw; }
+    .kindle-topbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 16px; border-bottom: 1px solid rgba(148,163,184,0.22); font-size: 13px; }
+    .kindle-controls { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+    .k-btn { padding: 5px 11px; border-radius: 8px; font-size: 12px; font-weight: 700; border: 1px solid rgba(148,163,184,0.35); background: rgba(148,163,184,0.12); color: inherit; cursor: pointer; }
+    .k-btn.active { border-color: #f59e0b; background: rgba(245,158,11,0.22); }
+    .kindle-stage { position: relative; flex: 1; display: flex; align-items: center; justify-content: center; padding: 14px; min-height: 62vh; overflow: auto; user-select: none; }
+    .kindle-img { max-width: 100%; max-height: 70vh; border-radius: 10px; box-shadow: 0 12px 35px rgba(0,0,0,0.45); transition: transform .2s; object-fit: contain; }
+    .kindle-shell.is-fullscreen .kindle-img { max-height: 82vh; }
+    .kindle-img.zoomed { max-height: none; max-width: none; width: 125%; cursor: zoom-out; }
+    .kindle-tap-left, .kindle-tap-right { position: absolute; top: 0; bottom: 0; width: 22%; cursor: pointer; z-index: 5; display: flex; align-items: center; opacity: 0; transition: opacity .2s; }
+    .kindle-tap-left { left: 0; justify-content: flex-start; padding-left: 14px; }
+    .kindle-tap-right { right: 0; justify-content: flex-end; padding-right: 14px; }
+    .kindle-stage:hover .kindle-tap-left, .kindle-stage:hover .kindle-tap-right { opacity: 0.75; }
+    .kindle-tap-pill { background: rgba(15,23,42,0.75); color: #fff; padding: 8px 12px; border-radius: 99px; font-weight: 800; font-size: 16px; }
+    .kindle-bottombar { padding: 10px 16px; border-top: 1px solid rgba(148,163,184,0.22); display: flex; flex-direction: column; gap: 8px; }
+    .kindle-progress-wrap { width: 100%; height: 6px; background: rgba(148,163,184,0.25); border-radius: 99px; overflow: hidden; }
+    .kindle-progress-fill { height: 100%; background: linear-gradient(90deg, #38bdf8, #22c55e); transition: width .25s; }
+    .kindle-thumbs { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; }
+    .k-thumb { padding: 4px 10px; border-radius: 6px; font-size: 11.5px; font-weight: 700; border: 1px solid rgba(148,163,184,0.3); background: transparent; color: inherit; cursor: pointer; white-space: nowrap; }
+    .k-thumb.active { background: #f59e0b; color: #0f172a; border-color: #f59e0b; }
+
+    @media (max-width: 860px) {
+      .bib-layout { grid-template-columns: 1fr; }
+      .bib-sidebar { max-height: 210px; }
+      .kindle-stage { min-height: 46vh; padding: 8px; }
+    }
+
   </style>
 </head>
 <body>
@@ -3107,6 +3162,14 @@
       <button class="tab-btn" onclick="switchTab('flashcards', this)">
         <span class="desktop-only-inline">🧠 Flashcards de Revisão (Estilo Anki)</span>
         <span class="mobile-only-inline">🧠 Flashcards</span>
+      </button>
+      <button class="tab-btn" onclick="switchTab('biblioteca', this)">
+        <span class="desktop-only-inline">📄 Planos &amp; PDFs</span>
+        <span class="mobile-only-inline">📄 Planos/PDFs</span>
+      </button>
+      <button class="tab-btn" onclick="switchTab('kindle', this)">
+        <span class="desktop-only-inline">📖 Leitor Kindle (Quadrinhos TAF)</span>
+        <span class="mobile-only-inline">📖 Kindle TAF</span>
       </button>
     </nav>
 
@@ -3549,6 +3612,64 @@
       </div>
     </div>
 
+
+    <!-- TAB 4: BIBLIOTECA DE PLANOS & PDFs -->
+    <section id="tab-biblioteca" class="tab-panel">
+      <div class="bib-layout">
+        <aside class="bib-sidebar" id="bib-sidebar-list"></aside>
+        <div class="bib-viewer">
+          <div class="bib-toolbar">
+            <div class="bib-doc-title" id="bib-current-title">Selecione um Plano ou PDF</div>
+            <div class="bib-actions">
+              <a id="bib-open-external" href="#" target="_blank" class="bib-btn" style="display:none;">↗ Abrir em Nova Aba / Baixar</a>
+            </div>
+          </div>
+          <div id="bib-plan-box" class="bib-plan-content" style="display:none;"></div>
+          <iframe id="bib-pdf-frame" class="bib-frame" src="" title="Visualizador de PDF"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: LEITOR TIPO KINDLE (QUADRINHOS TAF) -->
+    <section id="tab-kindle" class="tab-panel">
+      <div id="kindle-shell" class="kindle-shell theme-dark">
+        <div class="kindle-topbar">
+          <div>
+            <strong id="kindle-chapter-title" style="font-size:14px;">Slide 1 de 10 — Missão TAF 100%</strong>
+            <div id="kindle-chapter-note" style="font-size:12px;opacity:0.8;margin-top:2px;"></div>
+          </div>
+          <div class="kindle-controls">
+            <button class="k-btn active" onclick="setKindleTheme('dark', this)">🌙 Noite</button>
+            <button class="k-btn" onclick="setKindleTheme('sepia', this)">📜 Sépia</button>
+            <button class="k-btn" onclick="setKindleTheme('light', this)">☀️ Dia</button>
+            <button class="k-btn" id="kindle-zoom-btn" onclick="toggleKindleZoom()">🔍 Zoom</button>
+            <button class="k-btn" onclick="toggleKindleFullscreen()">⛶ Tela Cheia</button>
+          </div>
+        </div>
+
+        <div class="kindle-stage" id="kindle-stage">
+          <div class="kindle-tap-left" onclick="kindlePrev()" title="Página Anterior (←)">
+            <span class="kindle-tap-pill">◀</span>
+          </div>
+          <img id="kindle-img" class="kindle-img" src="taf_slides/slide_01.jpg" alt="Quadrinho TAF" onclick="toggleKindleZoom()" />
+          <div class="kindle-tap-right" onclick="kindleNext()" title="Próxima Página (→)">
+            <span class="kindle-tap-pill">▶</span>
+          </div>
+        </div>
+
+        <div class="kindle-bottombar">
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:12.5px;font-weight:700;">
+            <button class="k-btn" onclick="kindlePrev()">◀ Anterior</button>
+            <span id="kindle-page-indicator">Página 1 de 10 • 10%</span>
+            <button class="k-btn" onclick="kindleNext()">Próxima ▶</button>
+          </div>
+          <div class="kindle-progress-wrap">
+            <div id="kindle-progress-fill" class="kindle-progress-fill" style="width:10%;"></div>
+          </div>
+          <div class="kindle-thumbs" id="kindle-thumbs"></div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <script>
@@ -6094,6 +6215,8 @@
       renderDecksSidebar();
       rebuildFilteredCards();
       updateKPIs();
+    initBiblioteca();
+    initKindle();
     }
 
     // Sincronização automática ao focar na aba/app e a cada 10s em background
@@ -7733,6 +7856,174 @@
       document.getElementById("tab-" + tabName).classList.add("active");
       if (btn) btn.classList.add("active");
       if (tabName === "checklist") renderChecklist();
+    }
+
+
+    // === BIBLIOTECA DE PLANOS & PDFs ===
+    const TAF_PLAN_HTML = `
+      <div class="bib-alert">
+        <strong>🚨 ALERTA CRÍTICO DO EDITAL (ITEM 11.15):</strong><br>
+        1. <strong>Flexão de Braço (Masculino):</strong> Tem <strong>tempo máximo de 60 segundos</strong>, <strong>pés unidos</strong>, indicadores para frente e descida a 90° (mín. 20 | 100 pts: 35+).<br>
+        2. <strong>Abdominal (Masculino):</strong> <strong>Joelhos flexionados</strong>, pés unidos no chão, dorso das mãos tocando o solo atrás e cotovelos ultrapassando os joelhos na subida (mín. 32 | 100 pts: 47+). <strong>Você pode pedir apoio nos pés ao avaliador!</strong>
+      </div>
+      <h2>📅 Visão Geral: 40 Dias (08/12/2026 a 17/01/2027)</h2>
+      <table>
+        <thead><tr><th>Macrofase</th><th>Período</th><th>Foco Principal</th></tr></thead>
+        <tbody>
+          <tr><td><strong>1. Base & Técnica</strong></td><td>08/12 a 20/12 (Sem 1–2)</td><td>Adaptação na academia (RPE 6–7), postura oficial filmada e prevenção de canelite. <em>18/12: Gabarito Definitivo.</em></td></tr>
+          <tr><td><strong>2. Sobrecarga & Turbo</strong></td><td>21/12 a 03/01 (Sem 3–4)</td><td>Força explosiva de pernas, EMOM 60s de flexão, cadência abdominal e intervalados 400m/800m.</td></tr>
+          <tr><td><strong>3. Simulados & Polimento</strong></td><td>04/01 a 17/01 (Sem 5–6)</td><td><strong>05/01: Convocação → Emitir Atestado Médico (Anexo VII) até 13/01.</strong> Sem 6: reduzir volume 50% e descansar dia 16/01.</td></tr>
+        </tbody>
+      </table>
+      <h2>🗓️ Grade Semanal Tática (6x/Semana + Domingo Off)</h2>
+      <ul>
+        <li><strong>Segunda:</strong> Academia A (Supino Reto 4x8–10, Paralelas/Tríceps 3x10–12, Desenvolvimento 3x10, Prancha Pés Unidos 3x45–60s) + EMOM Flexão 5 min.</li>
+        <li><strong>Terça:</strong> Corrida 12 min (Intervalado 5–6x 400m) + Academia Preventiva (Panturrilha 3x15, Tibial Anterior 3x20, Abdutora 3x15).</li>
+        <li><strong>Quarta:</strong> <strong>1º Pista:</strong> 5–6 tiros de 40–50m (descanso 2–3 min) | <strong>2º Academia B:</strong> Agachamento Explosivo 4x6–8, Leg Press 3x8–10, Afundo 3x8, Mesa Flexora 3x10, Pliometria 3x6.</li>
+        <li><strong>Quinta:</strong> Academia C (RML Peito/Tríceps/Core) + Rodagem Leve Zona 2 (25–35 min).</li>
+        <li><strong>Sexta:</strong> <strong>1º Pista:</strong> 4–5 saídas explosivas (25–30m) | <strong>2º Academia D:</strong> Full Body + Abdominal Polia Alta 4x12–15, Anilha 3x15–20, Elevação de Joelhos 3x12–15, Tiros 20s.</li>
+        <li><strong>Sábado:</strong> Simulado Cronometrado / Tempo Run (na Sem 5: Simulado Completo na ordem oficial do Edital).</li>
+        <li><strong>Domingo:</strong> <strong>DESCANSO TOTAL</strong> (sono 8h, hidratação e recuperação muscular).</li>
+      </ul>
+    `;
+
+    const DOC_LIBRARY = [
+      { group: "🏃‍♂️ Planos de Treino TAF", id: "plan-taf", title: "Plano Mestre TAF 100% (40 Dias)", type: "html" },
+      { group: "🎧 Podcast & Revisão", id: "roteiro-pod", title: "Roteiro do Podcast (17 Tópicos)", type: "pdf", file: "roteiro-podcast-revisao-17-topicos-gcm-guarulhos.pdf" },
+      { group: "📚 PDFs Decupados (Legislação)", id: "pdf-144", title: "Art. 144 CF/88 (Segurança Pública)", type: "pdf", file: "artigo-144-cf88-decupado.pdf" },
+      { group: "📚 PDFs Decupados (Legislação)", id: "pdf-13022", title: "Lei 13.022/2014 (Estatuto Geral GCM)", type: "pdf", file: "lei-13022-2014-estatuto-geral-gcm-decupado.pdf" },
+      { group: "📚 PDFs Decupados (Legislação)", id: "pdf-13060", title: "Lei 13.060/2014 & Dec. 12.341 (Uso da Força)", type: "pdf", file: "lei-13060-2014-e-decreto-12341-2024-uso-da-forca-decupado.pdf" },
+      { group: "📚 PDFs Decupados (Legislação)", id: "pdf-7792", title: "Lei Mun. 7.792/2019 (GCM Guarulhos)", type: "pdf", file: "lei-municipal-7792-2019-gcm-guarulhos-decupado.pdf" },
+      { group: "📚 PDFs Decupados (Legislação)", id: "pdf-8361", title: "Lei Mun. 8.361/2025 & Dec. 44.264/2026", type: "pdf", file: "lei-municipal-8361-2025-e-decreto-44264-2026-gcm-guarulhos-decupado.pdf" },
+      { group: "📚 PDFs Decupados (Legislação)", id: "pdf-eca", title: "Lei 8.069/1990 (ECA)", type: "pdf", file: "lei-8069-1990-eca-decupado.pdf" },
+      { group: "📚 PDFs Decupados (Legislação)", id: "pdf-maria", title: "Lei 11.340/2006 (Maria da Penha)", type: "pdf", file: "lei-11340-2006-maria-da-penha-arts-1-a-7-decupado.pdf" },
+      { group: "📚 PDFs Decupados (Legislação)", id: "pdf-desarm", title: "Lei 10.826/2003 (Desarmamento)", type: "pdf", file: "lei-10826-2003-estatuto-do-desarmamento-decupado.pdf" },
+      { group: "📚 PDFs Decupados (Legislação)", id: "pdf-abuso", title: "Lei 13.869/2019 (Abuso de Autoridade)", type: "pdf", file: "lei-13869-2019-abuso-de-autoridade-decupado.pdf" },
+      { group: "📚 PDFs Decupados (Legislação)", id: "pdf-idosa", title: "Lei 10.741/2003 (Pessoa Idosa)", type: "pdf", file: "lei-10741-2003-estatuto-da-pessoa-idosa-decupado.pdf" },
+      { group: "📚 PDFs Decupados (Legislação)", id: "pdf-cp121", title: "Código Penal (Arts. 121 a 129)", type: "pdf", file: "codigo-penal-arts-121-a-129-decupado.pdf" },
+      { group: "📚 PDFs Decupados (Legislação)", id: "pdf-cp146", title: "Código Penal (Arts. 146 a 150)", type: "pdf", file: "codigo-penal-arts-146-a-150-decupado.pdf" },
+      { group: "📚 PDFs Decupados (Legislação)", id: "pdf-cp155", title: "Código Penal (Arts. 155 a 159)", type: "pdf", file: "codigo-penal-arts-155-a-159-decupado.pdf" },
+      { group: "📚 PDFs Decupados (Legislação)", id: "pdf-cp312", title: "Código Penal (Arts. 312 a 327)", type: "pdf", file: "codigo-penal-arts-312-a-327-decupado.pdf" },
+      { group: "📚 PDFs Decupados (Legislação)", id: "pdf-cpp", title: "CPP (Arts. 301 a 310 — Flagrante)", type: "pdf", file: "cpp-arts-301-a-310-decupado.pdf" }
+    ];
+
+    function initBiblioteca() {
+      const side = document.getElementById("bib-sidebar-list");
+      if (!side) return;
+      side.innerHTML = "";
+      let lastGroup = "";
+      DOC_LIBRARY.forEach((doc, idx) => {
+        if (doc.group !== lastGroup) {
+          lastGroup = doc.group;
+          const gEl = document.createElement("div");
+          gEl.className = "bib-group-title";
+          gEl.textContent = doc.group;
+          side.appendChild(gEl);
+        }
+        const btn = document.createElement("button");
+        btn.className = "bib-item" + (idx === 0 ? " active" : "");
+        btn.textContent = (doc.type === "html" ? "📋 " : "📕 ") + doc.title;
+        btn.onclick = () => selectBibDoc(doc, btn);
+        side.appendChild(btn);
+      });
+      selectBibDoc(DOC_LIBRARY[0], side.querySelector(".bib-item"));
+    }
+
+    function selectBibDoc(doc, btn) {
+      document.querySelectorAll(".bib-item").forEach(b => b.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+      document.getElementById("bib-current-title").textContent = doc.title;
+      const frame = document.getElementById("bib-pdf-frame");
+      const planBox = document.getElementById("bib-plan-box");
+      const ext = document.getElementById("bib-open-external");
+      if (doc.type === "html") {
+        frame.style.display = "none";
+        frame.src = "";
+        planBox.style.display = "block";
+        planBox.innerHTML = TAF_PLAN_HTML;
+        ext.style.display = "none";
+      } else {
+        planBox.style.display = "none";
+        frame.style.display = "block";
+        frame.src = doc.file;
+        ext.href = doc.file;
+        ext.style.display = "inline-block";
+      }
+    }
+
+    // === LEITOR TIPO KINDLE (QUADRINHOS TAF) ===
+    const KINDLE_PAGES = [
+      { src: "taf_slides/slide_01.jpg", title: "Slide 1 — Capa: Missão TAF 100%", note: "84 pontos na objetiva! Agora rumo aos 400 pontos até 17/01." },
+      { src: "taf_slides/slide_02.jpg", title: "Slide 2 — Linha do Tempo (40 Dias)", note: "08/12 Base • 18/12 Gabarito • 21/12 Turbo • 05/01 Atestado • 17/01 Dia D." },
+      { src: "taf_slides/slide_03.jpg", title: "Slide 3 — Flexão: Regras do Edital", note: "Tempo máximo 60s, pés unidos, indicadores p/ frente e 90° nos cotovelos." },
+      { src: "taf_slides/slide_04.jpg", title: "Slide 4 — Flexão: Treino na Academia", note: "Supino Reto, Paralelas/Tríceps, Prancha Pés Unidos e EMOM 60s." },
+      { src: "taf_slides/slide_05.jpg", title: "Slide 5 — Abdominal: Pegadinha do Edital", note: "Joelhos flexionados, dorso das mãos atrás e peça apoio nos pés ao avaliador!" },
+      { src: "taf_slides/slide_06.jpg", title: "Slide 6 — Abdominal: Treino na Academia", note: "Polia Alta, Anilha no peito, Elevação de Joelhos e Tiros de Cadência (47+)." },
+      { src: "taf_slides/slide_07.jpg", title: "Slide 7 — Corrida 50m: Largada & Explosão", note: "Saída em pé (afastamento anteroposterior), aceleração agressiva e só freie após 55m!" },
+      { src: "taf_slides/slide_08.jpg", title: "Slide 8 — Corrida 50m: Potência & Pliometria", note: "Regra de Ouro: tiros de 50m ANTES do treino pesado de pernas!" },
+      { src: "taf_slides/slide_09.jpg", title: "Slide 9 — Corrida 12 min: Ritmo & Anti-Canelite", note: "Controle de pace nas 3 zonas da pista + Tibial Anterior e Panturrilha." },
+      { src: "taf_slides/slide_10.jpg", title: "Slide 10 — Polimento & Vitória no Dia D", note: "Atestado Anexo VII (05–13/01), tapering 50%, checklist do portão e 400 pts!" }
+    ];
+    let kindleIndex = 0;
+
+    function initKindle() {
+      const thumbs = document.getElementById("kindle-thumbs");
+      if (!thumbs) return;
+      thumbs.innerHTML = "";
+      KINDLE_PAGES.forEach((p, idx) => {
+        const b = document.createElement("button");
+        b.className = "k-thumb" + (idx === 0 ? " active" : "");
+        b.textContent = (idx + 1) + ". " + p.title.split("—")[1].trim().slice(0, 18);
+        b.onclick = () => renderKindlePage(idx);
+        thumbs.appendChild(b);
+      });
+
+      const stage = document.getElementById("kindle-stage");
+      let touchStartX = 0;
+      stage.addEventListener("touchstart", e => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+      stage.addEventListener("touchend", e => {
+        const dx = e.changedTouches[0].screenX - touchStartX;
+        if (dx < -45) kindleNext();
+        else if (dx > 45) kindlePrev();
+      }, { passive: true });
+
+      document.addEventListener("keydown", e => {
+        const active = document.getElementById("tab-kindle").classList.contains("active");
+        if (!active) return;
+        if (e.key === "ArrowRight") kindleNext();
+        if (e.key === "ArrowLeft") kindlePrev();
+        if (e.key === "Escape") document.getElementById("kindle-shell").classList.remove("is-fullscreen");
+      });
+
+      renderKindlePage(0);
+    }
+
+    function renderKindlePage(idx) {
+      kindleIndex = Math.max(0, Math.min(KINDLE_PAGES.length - 1, idx));
+      const p = KINDLE_PAGES[kindleIndex];
+      const img = document.getElementById("kindle-img");
+      img.classList.remove("zoomed");
+      img.src = p.src;
+      document.getElementById("kindle-chapter-title").textContent = p.title;
+      document.getElementById("kindle-chapter-note").textContent = p.note;
+      const pct = Math.round(((kindleIndex + 1) / KINDLE_PAGES.length) * 100);
+      document.getElementById("kindle-page-indicator").textContent = `Página ${kindleIndex + 1} de ${KINDLE_PAGES.length} • ${pct}%`;
+      document.getElementById("kindle-progress-fill").style.width = pct + "%";
+      document.querySelectorAll(".k-thumb").forEach((b, i) => b.classList.toggle("active", i === kindleIndex));
+    }
+
+    function kindleNext() { if (kindleIndex < KINDLE_PAGES.length - 1) renderKindlePage(kindleIndex + 1); }
+    function kindlePrev() { if (kindleIndex > 0) renderKindlePage(kindleIndex - 1); }
+    function toggleKindleZoom() { document.getElementById("kindle-img").classList.toggle("zoomed"); }
+    function toggleKindleFullscreen() { document.getElementById("kindle-shell").classList.toggle("is-fullscreen"); }
+    function setKindleTheme(theme, btn) {
+      const shell = document.getElementById("kindle-shell");
+      shell.classList.remove("theme-dark", "theme-sepia", "theme-light");
+      shell.classList.add("theme-" + theme);
+      btn.parentElement.querySelectorAll(".k-btn").forEach(b => {
+        if (b.textContent.includes("Noite") || b.textContent.includes("Sépia") || b.textContent.includes("Dia")) b.classList.remove("active");
+      });
+      btn.classList.add("active");
     }
 
     // INICIALIZAÇÃO
