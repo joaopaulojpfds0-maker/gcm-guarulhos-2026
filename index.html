@@ -3009,7 +3009,8 @@
     .k-btn.active { border-color: #f59e0b; background: rgba(245,158,11,0.22); }
     .kindle-stage { position: relative; flex: 1; display: flex; align-items: center; justify-content: center; padding: 14px; min-height: 62vh; overflow: auto; user-select: none; }
     .kindle-img { max-width: 100%; max-height: 70vh; border-radius: 10px; box-shadow: 0 12px 35px rgba(0,0,0,0.45); transition: transform .2s; object-fit: contain; }
-    .kindle-shell.is-fullscreen .kindle-img { max-height: 82vh; }
+    .kindle-shell.is-fullscreen .kindle-stage { min-height: 0; overflow: hidden; padding: 8px 18px; }
+    .kindle-shell.is-fullscreen .kindle-img { max-height: 100%; max-width: 100%; width: auto; height: auto; }
     .kindle-img.zoomed { max-height: none; max-width: none; width: 125%; cursor: zoom-out; }
     .kindle-tap-left, .kindle-tap-right { position: absolute; top: 0; bottom: 0; width: 22%; cursor: pointer; z-index: 5; display: flex; align-items: center; opacity: 0; transition: opacity .2s; }
     .kindle-tap-left { left: 0; justify-content: flex-start; padding-left: 14px; }
