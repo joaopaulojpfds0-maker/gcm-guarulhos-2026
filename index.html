@@ -2979,6 +2979,9 @@
     .bib-item { text-align: left; background: rgba(30,41,59,0.65); border: 1px solid rgba(148,163,184,0.16); color: #e2e8f0; border-radius: 10px; padding: 10px 12px; cursor: pointer; font-size: 12.5px; font-weight: 600; transition: all .18s; display: flex; align-items: center; gap: 8px; }
     .bib-item:hover { border-color: #38bdf8; background: rgba(56,189,248,0.12); }
     .bib-item.active { border-color: #f59e0b; background: rgba(245,158,11,0.16); color: #fde68a; font-weight: 700; }
+    .bib-viewer.is-fullscreen { position: fixed; inset: 0; z-index: 9999; border-radius: 0; border: none; height: 100vh; width: 100vw; }
+    .bib-viewer.is-fullscreen .bib-frame { min-height: calc(100vh - 54px); }
+    .bib-viewer.is-fullscreen .bib-plan-content { max-height: calc(100vh - 54px); }
     .bib-viewer { background: rgba(15, 23, 42, 0.95); border: 1px solid rgba(148,163,184,0.22); border-radius: 14px; display: flex; flex-direction: column; overflow: hidden; min-height: 78vh; }
     .bib-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 16px; border-bottom: 1px solid rgba(148,163,184,0.18); background: rgba(11,18,32,0.9); }
     .bib-doc-title { font-size: 14px; font-weight: 800; color: #f8fafc; }
@@ -3621,6 +3624,7 @@
           <div class="bib-toolbar">
             <div class="bib-doc-title" id="bib-current-title">Selecione um Plano ou PDF</div>
             <div class="bib-actions">
+              <button id="bib-fs-btn" class="bib-btn" onclick="toggleBibFullscreen()">⛶ Tela Cheia</button>
               <a id="bib-open-external" href="#" target="_blank" class="bib-btn" style="display:none;">↗ Abrir em Nova Aba / Baixar</a>
             </div>
           </div>
@@ -8017,7 +8021,20 @@
     function kindleNext() { if (kindleIndex < KINDLE_PAGES.length - 1) renderKindlePage(kindleIndex + 1); }
     function kindlePrev() { if (kindleIndex > 0) renderKindlePage(kindleIndex - 1); }
     function toggleKindleZoom() { document.getElementById("kindle-img").classList.toggle("zoomed"); }
-    function toggleKindleFullscreen() { document.getElementById("kindle-shell").classList.toggle("is-fullscreen"); }
+    function toggleKindleFullscreen() {
+      const shell = document.getElementById("kindle-shell");
+      const isFs = shell.classList.toggle("is-fullscreen");
+      if (isFs && shell.requestFullscreen) { shell.requestFullscreen().catch(() => {}); }
+      else if (!isFs && document.fullscreenElement && document.exitFullscreen) { document.exitFullscreen().catch(() => {}); }
+    }
+    function toggleBibFullscreen() {
+      const viewer = document.querySelector(".bib-viewer");
+      const btn = document.getElementById("bib-fs-btn");
+      const isFs = viewer.classList.toggle("is-fullscreen");
+      btn.textContent = isFs ? "✕ Sair da Tela Cheia" : "⛶ Tela Cheia";
+      if (isFs && viewer.requestFullscreen) { viewer.requestFullscreen().catch(() => {}); }
+      else if (!isFs && document.fullscreenElement && document.exitFullscreen) { document.exitFullscreen().catch(() => {}); }
+    }
     function setKindleTheme(theme, btn) {
       const shell = document.getElementById("kindle-shell");
       shell.classList.remove("theme-dark", "theme-sepia", "theme-light");
