@@ -7967,6 +7967,8 @@
     let kindleIndex = 0;
 
     function initKindle() {
+      if (window.__kindleInitDone) return;
+      window.__kindleInitDone = true;
       const thumbs = document.getElementById("kindle-thumbs");
       if (!thumbs) return;
       thumbs.innerHTML = "";
